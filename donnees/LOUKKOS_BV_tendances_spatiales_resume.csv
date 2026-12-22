@@ -1,0 +1,4 @@
+system:index,Part_pentes_negatives_pct,Part_signif_baisse_pct,Part_signif_hausse_pct,Part_signif_totale_pct,Produit,Sen_max_mm_an,Sen_min_mm_an,Sen_moyen_pixels_mm_an,n_pixels,.geo
+0,100.0,0.0,0.0,0.0,CHIRPS v3,-0.05436782836914062,-12.892351695469447,-5.063033120617342,145,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,5.65874730021598,0.0,0.0,0.0,ERA5-Land,5.454465553977273,-0.8395747432002314,2.4428238311202803,34,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,41.36509051907465,0.0,0.0,0.0,TerraClimate,1.6968325791855206,-1.0465367965367967,0.2156774746265951,212,"{""type"":""MultiPoint"",""coordinates"":[]}"

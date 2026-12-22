@@ -1,0 +1,7 @@
+Variable,Echelle,Produit_A,Produit_B,n,R,R_anom,R_seuil_5pct,Ecart_B_vs_A_pct,RMSE_mm,RMSE_rel_pct
+"Praecipitations (mensuel, 1991-2020)",mensuelle,CHIRPS v3,ERA5-Land,360,0.902,0.892,0.103,-6.4,42.1,56
+"Praecipitations (mensuel, 1991-2020)",mensuelle,CHIRPS v3,TerraClimate,360,0.941,0.912,0.103,-11.7,35.1,48
+"Praecipitations (mensuel, 1991-2020)",mensuelle,ERA5-Land,TerraClimate,360,0.916,0.917,0.103,-5.7,34.7,49
+"Praecipitations (annuel, annaees hydrologiques)",annuelle,CHIRPS v3,ERA5-Land,29,0.931,0.931,0.367,-6.3,136.3,15
+"Praecipitations (annuel, annaees hydrologiques)",annuelle,CHIRPS v3,TerraClimate,29,0.942,0.942,0.367,-12.2,164.1,19
+"Praecipitations (annuel, annaees hydrologiques)",annuelle,ERA5-Land,TerraClimate,29,0.936,0.936,0.367,-6.3,127.4,15
